@@ -17,12 +17,14 @@ Esta página solo deja constancia de que el proyecto existe. El código fuente e
 
 Está hecho con Next.js, React y Tailwind CSS, y publicado en Cloudflare Workers.
 
-## Cómo pedir acceso al código
+## Contacto y acceso al código
+
+**Correo:** [support@isastoretech.com](mailto:support@isastoretech.com) (IRR, a cargo del desarrollo)
 
 El acceso se da a Mensajería Mr. Express y a las personas que el negocio autorice.
 
 1. Creá una cuenta en [GitHub](https://github.com/signup), si todavía no tenés.
-2. Enviá tu nombre de usuario de GitHub a IRR, a cargo del desarrollo: https://isabelarodriguezr.vercel.app/es
+2. Escribí a support@isastoretech.com con tu nombre, tu usuario de GitHub y tu relación con el negocio.
 3. Cuando se confirme la autorización, vas a recibir una invitación de GitHub por correo.
 
 ## Consultas sobre envíos
